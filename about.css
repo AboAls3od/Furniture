@@ -1,0 +1,283 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+}
+body {
+    
+    color: #333;
+}
+h2{
+    margin-bottom: 30px;
+    color: rgb(36, 36, 106);
+}
+h4,h3{
+    margin-bottom: 15px;
+}
+.hero-content p{
+    color: black;
+    transform: translate(2px,10px);
+}
+.hero-content span{
+    color:white;
+}
+
+.hero {
+    position: relative;
+    padding: 120px 20px;
+    text-align: center;
+    color: #fff;
+       
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+}
+
+
+.pick-items {
+    padding: 80px 20px;
+}
+.pick-items .container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.pick-items .container .text{
+    padding: 40px;
+    margin-bottom: 65px;
+    line-height: 1.6;
+}
+
+.pick-items img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.more-about {
+    background: #fafafa;
+    padding: 80px 20px;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.row {
+    display: flex;
+ justify-content: right;
+ align-content: center;
+ max-width: 1100px;
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 40px;
+    border: 2px solid #e0e0e0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.row .content-box{
+    width: 60%;
+    padding-left: 40px;
+    margin-right: 40px;
+}
+.row.reverse {
+    display: flex;
+ justify-content:left;
+ align-content: center;
+    max-width: 1100px;
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 40px;
+    border: 2px solid #e0e0e0;
+    box-shadow:0 1px 5px rgba(0, 0, 0, 0.1);
+}
+.row.reverse .content-box{
+    width: 70%;
+}
+.row.reverse .img-box {
+
+width: 70%;
+    text-align: end;
+    padding: 0px;
+}
+
+.row .img-box {
+    width: 80%;
+    text-align: start;
+    padding: 0px; 
+}
+
+.row .img-box img {
+    width: 70%;
+    height: 400px;
+    border-radius: 12px;
+}
+.content-box {
+   
+    padding: 30px;
+}
+.content-box p{
+    line-height: 1.6;
+}
+
+.testim{
+
+    margin-top: 40px;
+    text-align: center;
+    color: rgb(36, 36, 106);
+    margin-bottom: 20px;
+}
+
+.testimonials {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f5f5f5;
+}
+.testimonials .quote {
+    max-width: 700px;
+    margin: 30px auto;
+    font-style: italic;
+}
+
+.testimonials .img-qoute{
+
+   width: 35px;
+    height: 37px;
+    transform: translate(280px, -70px);
+}
+
+.user img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.who{
+    margin-top: 40px;
+    text-align: center;
+    color: rgb(36, 36, 106);
+    margin-bottom: 20px;
+}
+
+.team {
+    padding: 80px 20px;
+    text-align: center;
+}
+.team-content {
+    max-width: 1100px;
+    margin: auto;
+    width: 40%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    align-content: center;
+    gap: 33px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+.member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+.member h4 {
+    margin: 10px 0 5px;
+}
+
+
+footer {
+background-color: #f8fafc;
+padding: 60px 5% 20px;
+}
+
+.footer-content {
+display: flex;
+justify-content: space-between;
+gap: 40px;
+margin-bottom: 40px;
+flex-wrap: wrap;
+}
+
+.footer-col {
+flex: 1;
+min-width: 180px;
+}
+
+.footer-col .footer-fp{
+
+    color:#64748b; 
+    font-size:14px;
+     line-height:1.6;
+}
+.footer-col .logo {
+flex: 2;
+margin-bottom: 20px
+}
+
+.footer-col h4 {
+font-size: 18px;
+margin-bottom: 20px;
+color: #1e293b;
+}
+
+.footer-col ul {
+list-style: none;
+padding: 0;
+}
+
+.footer-col ul li {
+margin-bottom: 12px;
+color: #64748b;
+font-size: 14px;
+cursor: pointer;
+}
+
+
+
+.footer-col .contact-info {
+
+    margin-top:20px; 
+    color:#1e293b; 
+    font-size:14px;
+    line-height: 1.6;
+}
+
+
+.footer-col .contact-info i {
+    color:#d97706; 
+    width:20px;
+}
+.footer-bottom {
+border-top: 1px solid #e2e8f0;
+padding-top: 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+color: #94a3b8;
+font-size: 14px;
+}
+
+.social-icons {
+display: flex;
+align-items: center;
+}
+
+.social-icons i {
+margin-left: 15px;
+color: #1e293b;
+cursor: pointer;
+}
